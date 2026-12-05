@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 22:32",
+ "updated": "2026-12-05 22:15",
  "source": "https://www.ats-japan.com/",
  "items": [
   {
@@ -195,7 +195,7 @@
    "price": 530000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-12-02"
+   "modified": "2026-12-05"
   },
   {
    "id": 61936,
@@ -634,10 +634,10 @@
    "condition": "中古",
    "size": "40ft",
    "kind": "海上コンテナ",
-   "price": 360000,
+   "price": 460000,
    "price_from": true,
    "date": "2018-05-09",
-   "modified": "2026-12-04"
+   "modified": "2026-12-05"
   },
   {
    "id": 8134,
