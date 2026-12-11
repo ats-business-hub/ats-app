@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 23:00",
+ "updated": "2026-12-11 17:00",
  "source": "https://www.ats-japan.com/",
  "items": [
   {
@@ -13,7 +13,7 @@
    "price": 1850000,
    "price_from": false,
    "date": "2026-12-10",
-   "modified": "2026-12-10"
+   "modified": "2026-12-11"
   },
   {
    "id": 70081,
@@ -104,7 +104,7 @@
    "price": 2600000,
    "price_from": false,
    "date": "2025-10-31",
-   "modified": "2026-11-24"
+   "modified": "2026-12-11"
   },
   {
    "id": 70064,
@@ -130,7 +130,7 @@
    "price": 460000,
    "price_from": true,
    "date": "2025-10-31",
-   "modified": "2026-12-10"
+   "modified": "2026-12-11"
   },
   {
    "id": 70058,
@@ -156,7 +156,7 @@
    "price": 968000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-11-24"
+   "modified": "2026-12-11"
   },
   {
    "id": 61977,
@@ -611,7 +611,7 @@
    "price": 420000,
    "price_from": true,
    "date": "2018-05-09",
-   "modified": "2026-12-04"
+   "modified": "2026-12-11"
   },
   {
    "id": 8161,
@@ -637,7 +637,7 @@
    "price": null,
    "price_from": false,
    "date": "2018-05-09",
-   "modified": "2026-12-04"
+   "modified": "2026-12-11"
   },
   {
    "id": 8135,
@@ -663,7 +663,7 @@
    "price": 540000,
    "price_from": true,
    "date": "2018-05-09",
-   "modified": "2026-12-04"
+   "modified": "2026-12-11"
   },
   {
    "id": 8125,
