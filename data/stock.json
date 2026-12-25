@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 22:59",
+ "updated": "2026-12-25 22:44",
  "source": "https://www.ats-japan.com/",
  "items": [
   {
@@ -530,10 +530,10 @@
    "condition": "新品",
    "size": "12ft",
    "kind": "海上コンテナ",
-   "price": 648000,
+   "price": 548000,
    "price_from": false,
    "date": "2024-12-06",
-   "modified": "2026-11-24"
+   "modified": "2026-12-25"
   },
   {
    "id": 61582,
@@ -543,10 +543,10 @@
    "condition": "新品",
    "size": "12ft",
    "kind": "海上コンテナ",
-   "price": 648000,
+   "price": 548000,
    "price_from": false,
    "date": "2024-12-06",
-   "modified": "2026-11-24"
+   "modified": "2026-12-25"
   },
   {
    "id": 61579,
@@ -556,10 +556,10 @@
    "condition": "新品",
    "size": "10ft",
    "kind": "海上コンテナ",
-   "price": 598000,
+   "price": 448000,
    "price_from": false,
    "date": "2024-12-06",
-   "modified": "2026-11-24"
+   "modified": "2026-12-25"
   },
   {
    "id": 61571,
@@ -608,10 +608,10 @@
    "condition": "新品",
    "size": "10ft",
    "kind": "海上コンテナ",
-   "price": 420000,
+   "price": 448000,
    "price_from": true,
    "date": "2018-05-09",
-   "modified": "2026-12-22"
+   "modified": "2026-12-25"
   },
   {
    "id": 8161,
@@ -624,7 +624,7 @@
    "price": 768000,
    "price_from": true,
    "date": "2018-05-09",
-   "modified": "2026-12-22"
+   "modified": "2026-12-25"
   },
   {
    "id": 8155,
@@ -637,7 +637,7 @@
    "price": null,
    "price_from": false,
    "date": "2018-05-09",
-   "modified": "2026-12-22"
+   "modified": "2026-12-25"
   },
   {
    "id": 8135,
@@ -650,7 +650,7 @@
    "price": 460000,
    "price_from": true,
    "date": "2018-05-09",
-   "modified": "2026-12-22"
+   "modified": "2026-12-25"
   },
   {
    "id": 8134,
@@ -660,10 +660,10 @@
    "condition": "新品",
    "size": "12ft",
    "kind": "海上コンテナ",
-   "price": 540000,
+   "price": 548000,
    "price_from": true,
    "date": "2018-05-09",
-   "modified": "2026-12-22"
+   "modified": "2026-12-25"
   },
   {
    "id": 8125,
@@ -686,10 +686,10 @@
    "condition": "中古",
    "size": "12ft",
    "kind": "JRコンテナ",
-   "price": 235000,
+   "price": 330000,
    "price_from": true,
    "date": "2018-05-09",
-   "modified": "2026-12-16"
+   "modified": "2026-12-25"
   },
   {
    "id": 8130,
