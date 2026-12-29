@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 22:44",
+ "updated": "2026-12-30 04:57",
  "source": "https://www.ats-japan.com/",
  "items": [
   {
@@ -26,7 +26,7 @@
    "price": null,
    "price_from": false,
    "date": "2025-10-31",
-   "modified": "2026-11-23"
+   "modified": "2026-12-29"
   },
   {
    "id": 70077,
@@ -52,7 +52,7 @@
    "price": 1080000,
    "price_from": true,
    "date": "2025-10-31",
-   "modified": "2026-11-24"
+   "modified": "2026-12-29"
   },
   {
    "id": 70073,
@@ -65,7 +65,7 @@
    "price": 980000,
    "price_from": true,
    "date": "2025-10-31",
-   "modified": "2026-11-24"
+   "modified": "2026-12-29"
   },
   {
    "id": 70070,
@@ -117,7 +117,7 @@
    "price": 1300000,
    "price_from": true,
    "date": "2025-10-31",
-   "modified": "2026-11-24"
+   "modified": "2026-12-29"
   },
   {
    "id": 70061,
@@ -169,7 +169,7 @@
    "price": 1288000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-11-24"
+   "modified": "2026-12-29"
   },
   {
    "id": 61973,
@@ -182,7 +182,7 @@
    "price": 788000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-11-24"
+   "modified": "2026-12-29"
   },
   {
    "id": 61968,
@@ -195,7 +195,7 @@
    "price": 680000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-11-24"
+   "modified": "2026-12-29"
   },
   {
    "id": 61961,
@@ -208,7 +208,7 @@
    "price": 530000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-12-22"
+   "modified": "2026-12-29"
   },
   {
    "id": 61936,
@@ -533,7 +533,7 @@
    "price": 548000,
    "price_from": false,
    "date": "2024-12-06",
-   "modified": "2026-12-25"
+   "modified": "2026-12-29"
   },
   {
    "id": 61582,
@@ -546,7 +546,7 @@
    "price": 548000,
    "price_from": false,
    "date": "2024-12-06",
-   "modified": "2026-12-25"
+   "modified": "2026-12-29"
   },
   {
    "id": 61579,
@@ -637,7 +637,7 @@
    "price": null,
    "price_from": false,
    "date": "2018-05-09",
-   "modified": "2026-12-25"
+   "modified": "2026-12-29"
   },
   {
    "id": 8135,
@@ -650,7 +650,7 @@
    "price": 460000,
    "price_from": true,
    "date": "2018-05-09",
-   "modified": "2026-12-25"
+   "modified": "2026-12-29"
   },
   {
    "id": 8134,
@@ -689,7 +689,7 @@
    "price": 330000,
    "price_from": true,
    "date": "2018-05-09",
-   "modified": "2026-12-25"
+   "modified": "2026-12-29"
   },
   {
    "id": 8130,
