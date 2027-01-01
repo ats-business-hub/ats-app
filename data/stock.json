@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 15:53",
+ "updated": "2027-01-02 04:51",
  "source": "https://www.ats-japan.com/",
  "items": [
   {
@@ -13,7 +13,7 @@
    "price": 1850000,
    "price_from": false,
    "date": "2026-12-10",
-   "modified": "2026-12-11"
+   "modified": "2027-01-01"
   },
   {
    "id": 70081,
@@ -39,7 +39,7 @@
    "price": 1120000,
    "price_from": true,
    "date": "2025-10-31",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 70075,
@@ -52,7 +52,7 @@
    "price": 1080000,
    "price_from": true,
    "date": "2025-10-31",
-   "modified": "2026-12-29"
+   "modified": "2027-01-01"
   },
   {
    "id": 70073,
@@ -65,7 +65,7 @@
    "price": 980000,
    "price_from": true,
    "date": "2025-10-31",
-   "modified": "2026-12-29"
+   "modified": "2027-01-01"
   },
   {
    "id": 70070,
@@ -91,7 +91,7 @@
    "price": 548000,
    "price_from": false,
    "date": "2025-10-31",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 70066,
@@ -104,7 +104,7 @@
    "price": 2600000,
    "price_from": false,
    "date": "2025-10-31",
-   "modified": "2026-12-11"
+   "modified": "2027-01-01"
   },
   {
    "id": 70064,
@@ -117,7 +117,7 @@
    "price": 1300000,
    "price_from": true,
    "date": "2025-10-31",
-   "modified": "2026-12-29"
+   "modified": "2027-01-01"
   },
   {
    "id": 70061,
@@ -130,7 +130,7 @@
    "price": 460000,
    "price_from": true,
    "date": "2025-10-31",
-   "modified": "2026-12-22"
+   "modified": "2027-01-01"
   },
   {
    "id": 70058,
@@ -143,7 +143,7 @@
    "price": 498000,
    "price_from": true,
    "date": "2025-10-31",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 61982,
@@ -156,7 +156,7 @@
    "price": 968000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-12-11"
+   "modified": "2027-01-01"
   },
   {
    "id": 61977,
@@ -169,7 +169,7 @@
    "price": 1288000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-12-29"
+   "modified": "2027-01-01"
   },
   {
    "id": 61973,
@@ -182,7 +182,7 @@
    "price": 788000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-12-29"
+   "modified": "2027-01-01"
   },
   {
    "id": 61968,
@@ -195,7 +195,7 @@
    "price": 680000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-12-29"
+   "modified": "2027-01-01"
   },
   {
    "id": 61961,
@@ -208,7 +208,7 @@
    "price": 530000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-12-30"
+   "modified": "2027-01-01"
   },
   {
    "id": 61936,
@@ -221,7 +221,7 @@
    "price": 298000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 61934,
@@ -234,7 +234,7 @@
    "price": 2180000,
    "price_from": true,
    "date": "2024-12-21",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 61932,
@@ -247,7 +247,7 @@
    "price": 1550000,
    "price_from": false,
    "date": "2024-12-21",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 61715,
@@ -260,7 +260,7 @@
    "price": 788000,
    "price_from": false,
    "date": "2024-12-10",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 61712,
@@ -273,7 +273,7 @@
    "price": 788000,
    "price_from": false,
    "date": "2024-12-10",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 61683,
@@ -286,7 +286,7 @@
    "price": 788000,
    "price_from": false,
    "date": "2024-12-10",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 61681,
@@ -299,7 +299,7 @@
    "price": 548000,
    "price_from": false,
    "date": "2024-12-08",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 61679,
@@ -312,7 +312,7 @@
    "price": 548000,
    "price_from": false,
    "date": "2024-12-08",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 61676,
@@ -325,7 +325,7 @@
    "price": 548000,
    "price_from": false,
    "date": "2024-12-08",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 61670,
@@ -338,7 +338,7 @@
    "price": 548000,
    "price_from": false,
    "date": "2024-12-08",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 61667,
@@ -351,7 +351,7 @@
    "price": 548000,
    "price_from": false,
    "date": "2024-12-08",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 61665,
@@ -364,7 +364,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-08",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61663,
@@ -377,7 +377,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-08",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61657,
@@ -390,7 +390,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-08",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61654,
@@ -403,7 +403,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-08",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61651,
@@ -416,7 +416,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-08",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61601,
@@ -429,7 +429,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-08",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61600,
@@ -442,7 +442,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-08",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61599,
@@ -455,7 +455,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-06",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61598,
@@ -468,7 +468,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-06",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61597,
@@ -481,7 +481,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-06",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61596,
@@ -494,7 +494,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-06",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61594,
@@ -507,7 +507,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-06",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61589,
@@ -520,7 +520,7 @@
    "price": 398000,
    "price_from": true,
    "date": "2024-12-06",
-   "modified": "2026-12-04"
+   "modified": "2027-01-01"
   },
   {
    "id": 61584,
@@ -533,7 +533,7 @@
    "price": 548000,
    "price_from": false,
    "date": "2024-12-06",
-   "modified": "2026-12-29"
+   "modified": "2027-01-01"
   },
   {
    "id": 61582,
@@ -546,7 +546,7 @@
    "price": 548000,
    "price_from": false,
    "date": "2024-12-06",
-   "modified": "2026-12-29"
+   "modified": "2027-01-01"
   },
   {
    "id": 61579,
@@ -559,7 +559,7 @@
    "price": 448000,
    "price_from": false,
    "date": "2024-12-06",
-   "modified": "2026-12-30"
+   "modified": "2027-01-01"
   },
   {
    "id": 61571,
@@ -572,7 +572,7 @@
    "price": 438000,
    "price_from": false,
    "date": "2024-12-06",
-   "modified": "2026-11-24"
+   "modified": "2027-01-01"
   },
   {
    "id": 8190,
