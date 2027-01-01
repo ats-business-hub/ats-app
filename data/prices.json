@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 04:57",
+ "updated": "2027-01-01 15:53",
  "source": "https://www.ats-japan.com/",
  "items": {
   "used_10ft": 270000,
@@ -11,8 +11,6 @@
   "used_40ftHC": 580000,
   "new_10ft": 448000,
   "new_12ft": 548000,
-  "new_20ft": 398000,
-  "new_20ftHC": 548000,
   "new_40ft": 768000,
   "new_40ftHC": 788000
  }
